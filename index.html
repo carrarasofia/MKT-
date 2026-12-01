@@ -641,6 +641,105 @@
       }
 
       /* ==========================================================================
+         QUIÉN SOY
+         ========================================================================== */
+      .about {
+        border-top: 1px solid var(--color-borde);
+      }
+
+      .about-layout {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 28px;
+        align-items: start;
+      }
+
+      .about-story {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+      }
+
+      .about-profile {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 18px 22px;
+        margin-bottom: 4px;
+      }
+
+      .about-photo {
+        width: 124px;
+        height: 124px;
+        flex-shrink: 0;
+        border-radius: var(--radius-md);
+        overflow: hidden;
+        background-color: var(--color-celeste);
+        border: 3px solid var(--color-superficie);
+        box-shadow: var(--shadow-soft);
+      }
+
+      .about-photo img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: 42% 28%;
+        transform: scale(1.18);
+        transform-origin: 45% 32%;
+      }
+
+      .about-heading .section-title {
+        margin-bottom: 0;
+      }
+
+      .about-story p {
+        font-size: 1.02rem;
+        max-width: 56ch;
+      }
+
+      .about-highlights {
+        list-style: none;
+        padding: 24px;
+        background-color: var(--color-superficie);
+        border: 1px solid var(--color-borde);
+        border-radius: var(--radius-md);
+        display: flex;
+        flex-direction: column;
+      }
+
+      .about-item {
+        padding-block: 18px;
+        border-top: 1px solid var(--color-borde);
+      }
+
+      .about-item:first-child {
+        padding-top: 0;
+        border-top: none;
+      }
+
+      .about-item:last-child {
+        padding-bottom: 0;
+      }
+
+      .about-item-label {
+        font-size: 0.84rem;
+        font-weight: 700;
+        color: var(--color-celeste-oscuro);
+        margin-bottom: 4px;
+      }
+
+      .about-item h3 {
+        font-size: 1.15rem;
+        font-weight: 600;
+        line-height: 1.25;
+        margin-bottom: 6px;
+      }
+
+      .about-item p {
+        font-size: 0.95rem;
+      }
+
+      /* ==========================================================================
          5. CÓMO FUNCIONA (3 PASOS)
          ========================================================================== */
       .steps-list {
@@ -891,6 +990,21 @@
           padding: 52px 48px;
         }
 
+        .about-layout {
+          grid-template-columns: 1.06fr 0.94fr;
+          gap: 48px;
+          align-items: center;
+        }
+
+        .about-photo {
+          width: 156px;
+          height: 156px;
+        }
+
+        .about-highlights {
+          padding: 28px 30px;
+        }
+
         .steps-list {
           grid-template-columns: repeat(3, 1fr);
           gap: 24px;
@@ -965,6 +1079,7 @@
           <a href="#a-medida">A tu medida</a>
           <a href="#ejes">Qué practicamos</a>
           <a href="#sin-juicios">Sin juicios</a>
+          <a href="#quien-soy">Quién soy</a>
           <a href="#como-funciona">Cómo funciona</a>
         </nav>
 
@@ -997,7 +1112,7 @@
             </h1>
 
             <p class="hero-subtitle">
-              Clases de 60 minutos armadas a tu medida para soltarte al hablar, sin vergüenza ni instituto rígido.
+              Clases de 60 minutos armadas a tu medida para soltarte al hablar, con objetivos claros y sin vergüenza.
             </p>
 
             <div class="hero-actions">
@@ -1081,8 +1196,8 @@
             <article class="pillar-card">
               <figure class="illustration-slot illustration-slot--card">
                 <img
-                  src="/src/assets/images/gatito_charlando_1796137786902.jpg"
-                  alt="Ilustración del gatito de Easy Peasy con lentes verdes y auriculares charlando por videollamada"
+                  src="/src/assets/images/gatito_conversacion_sillon_1796159280449.jpg"
+                  alt="Ilustración del gatito de Easy Peasy con lentes verdes sentado en un sillón celeste frente a su laptop con un globo de diálogo"
                   loading="lazy"
                   referrerpolicy="no-referrer"
                 />
@@ -1110,17 +1225,19 @@
               <p class="pillar-topics">Práctica real · Estrategias simples · A tu ritmo</p>
             </article>
 
-            <article class="pillar-card pillar-card--accent">
-              <div>
-                <div class="pillar-highlight">
-                  <strong>Tu objetivo manda</strong>
-                  <span>Desde retomar después de años hasta preparar una charla puntual.</span>
-                </div>
-                <h3>A tu medida</h3>
-                <p>
-                  ¿Tenés que presentar un proyecto en la facu, comunicarte mejor en tu primer trabajo o practicar un tema puntual? Armamos las clases alrededor de lo que necesitás hoy.
-                </p>
-              </div>
+            <article class="pillar-card">
+              <figure class="illustration-slot illustration-slot--card">
+                <img
+                  src="/src/assets/images/gatito_a_tu_medida_1796159453287.jpg"
+                  alt="Ilustración del gatito de Easy Peasy con lentes verdes encastrando dos piezas de rompecabezas sobre una alfombra celeste con auriculares, globo terráqueo y una taza"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                />
+              </figure>
+              <h3>A tu medida</h3>
+              <p>
+                ¿Tenés que presentar un proyecto en la facu, comunicarte mejor en tu primer trabajo o practicar un tema puntual? Armamos las clases alrededor de lo que necesitás hoy.
+              </p>
               <p class="pillar-topics">Facultad · Primeros trabajos · Metas propias</p>
             </article>
           </div>
@@ -1141,6 +1258,60 @@
               </p>
             </div>
           </div>
+        </div>
+      </section>
+
+      <!-- QUIÉN SOY -->
+      <section class="about" id="quien-soy">
+        <div class="container about-layout anim-on-view">
+          <div class="about-story">
+            <div class="about-profile">
+              <figure class="about-photo">
+                <img
+                  src="/assets/aistudio/0F30ECFF-6BDB-4165-8FE1-8D1775548862_bc3d08be.jpg"
+                  alt="Foto de Sofía, profe de inglés de Easy Peasy"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                />
+              </figure>
+              <div class="about-heading">
+                <p class="section-kicker">Quién soy</p>
+                <h2 class="section-title">Hola, soy Sofía</h2>
+              </div>
+            </div>
+            <p>
+              Soy profe de inglés y doy clases particulares online pensadas alrededor de lo que cada persona quiere lograr, desde soltarse al hablar hasta preparar un examen internacional.
+            </p>
+            <p>
+              Acompaño trayectorias educativas y diseño materiales propios con recursos digitales. Para mí enseñar inglés no es repetir reglas de memoria: es armar un espacio cercano, participativo y claro donde ganes confianza y autonomía para hablar de verdad.
+            </p>
+          </div>
+
+          <ul class="about-highlights" aria-label="Experiencia y enfoque">
+            <li class="about-item">
+              <p class="about-item-label">Clases dinámicas</p>
+              <h3>Materiales propios y recursos digitales</h3>
+              <p>
+                Planifico cada encuentro desde cero con actividades participativas, siempre adaptadas al nivel y los intereses de quien está del otro lado.
+              </p>
+            </li>
+
+            <li class="about-item">
+              <p class="about-item-label">Clases online y empresas</p>
+              <h3>Experiencia dando clases particulares y cursos</h3>
+              <p>
+                Acompaño a estudiantes en clases individuales por videollamada y también di cursos personalizados para equipos de empresas.
+              </p>
+            </li>
+
+            <li class="about-item">
+              <p class="about-item-label">Certificaciones</p>
+              <h3>Preparación de exámenes internacionales</h3>
+              <p>
+                Preparación acompañada para Cambridge, IELTS, TOEIC, APTIS y exámenes de ingreso, con práctica concreta en lo que más necesitás reforzar.
+              </p>
+            </li>
+          </ul>
         </div>
       </section>
 
