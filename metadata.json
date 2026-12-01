@@ -1,0 +1,6 @@
+{
+  "name": "Easy Peasy — El inglés que sí entendés",
+  "description": "Clases particulares de inglés online, individuales y a tu medida por videollamada. Practicá conversación, prepará exámenes y soltate al hablar sin juicios.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

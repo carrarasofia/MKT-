@@ -1,0 +1,1319 @@
+<!doctype html>
+<html lang="es-AR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Easy Peasy — El inglés que sí entendés</title>
+    <meta
+      name="description"
+      content="Clases particulares de inglés online, individuales y a tu medida por videollamada. Practicá conversación, prepará exámenes y soltate al hablar sin juicios."
+    />
+    <meta property="og:title" content="Easy Peasy — El inglés que sí entendés" />
+    <meta
+      property="og:description"
+      content="Clases particulares de inglés online, individuales y a tu medida por videollamada. Practicá conversación, prepará exámenes y soltate al hablar sin juicios."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Favicon: logo minimalista del gatito con gafas verdes -->
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none'%3E%3Crect width='64' height='64' rx='18' fill='%23FAF6EE'/%3E%3Cpath d='M16 26L19 13L29 20C31 19.6 33 19.6 35 20L45 13L48 26C51 29.8 52 34.5 51 39.5C49.5 47 42 52 32 52C22 52 14.5 47 13 39.5C12 34.5 13 29.8 16 26Z' stroke='%232B3338' stroke-width='2.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='24' cy='34' r='6.5' stroke='%232E7D5B' stroke-width='3'/%3E%3Ccircle cx='40' cy='34' r='6.5' stroke='%232E7D5B' stroke-width='3'/%3E%3Cpath d='M30.5 34H33.5' stroke='%232E7D5B' stroke-width='3' stroke-linecap='round'/%3E%3Cpath d='M30 42.5C31.2 43.8 32.8 43.8 34 42.5' stroke='%232B3338' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E"
+    />
+
+    <!-- Tipografías redondeadas y amigables (reemplazo web para Bobby Jones y Agrandir) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&family=Fredoka:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      /* ==========================================================================
+         PALETA Y TOKENS DE MARCA — EASY PEASY
+         Reemplazá los valores [HEX] por los códigos exactos de tu paleta si querés
+         ========================================================================== */
+      :root {
+        --color-crema: #FAF6EE;          /* [HEX cremita de fondo] */
+        --color-crema-suave: #F3ECE0;    /* [HEX cremita superficie secundaria] */
+        --color-superficie: #FFFDF9;     /* superficie clara para tarjetas */
+
+        --color-celeste: #D9EEF7;        /* [HEX celeste suave de la marca] */
+        --color-celeste-suave: #EBF6FB;  /* celeste muy suave para bloques */
+        --color-celeste-borde: #A6D4E8;  /* celeste para marcos sutiles */
+        --color-celeste-oscuro: #1C647E; /* celeste legible para texto y etiquetas */
+
+        --color-verde: #2E7D5B;          /* [HEX verde de la marca] */
+        --color-verde-hover: #226045;    /* verde en estado hover */
+        --color-verde-suave: #E2F2EA;    /* verde claro de apoyo */
+
+        --color-gris-oscuro: #2B3338;    /* [HEX gris principal para títulos] */
+        --color-gris: #505B63;           /* [HEX gris medio para textos] */
+        --color-gris-suave: #6C7880;     /* gris secundario legible */
+        --color-borde: #E5DFD3;          /* borde cálido sutil */
+
+        --font-titulos: "Fredoka", ui-rounded, "Hiragino Maru Gothic ProN", sans-serif;
+        --font-texto: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+        --radius-sm: 14px;
+        --radius-md: 22px;
+        --radius-lg: 30px;
+        --radius-full: 999px;
+
+        --shadow-soft: 0 10px 30px -12px rgba(43, 51, 56, 0.08);
+        --shadow-float: 0 12px 28px -6px rgba(34, 96, 69, 0.34);
+
+        --container-max: 1120px;
+        --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+      }
+
+      /* ==========================================================================
+         RESET Y BASE (MOBILE FIRST)
+         ========================================================================== */
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+        -webkit-text-size-adjust: 100%;
+      }
+
+      body {
+        margin: 0;
+        background-color: var(--color-crema);
+        color: var(--color-gris-oscuro);
+        font-family: var(--font-texto);
+        font-size: 1rem;
+        line-height: 1.65;
+        text-rendering: optimizeLegibility;
+        -webkit-font-smoothing: antialiased;
+        overflow-x: hidden;
+      }
+
+      img,
+      svg {
+        display: block;
+        max-width: 100%;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      h1,
+      h2,
+      h3,
+      p,
+      ul,
+      ol,
+      figure,
+      blockquote {
+        margin: 0;
+      }
+
+      h1,
+      h2,
+      h3 {
+        font-family: var(--font-titulos);
+        color: var(--color-gris-oscuro);
+        letter-spacing: -0.015em;
+        text-wrap: balance;
+      }
+
+      p {
+        color: var(--color-gris);
+      }
+
+      :focus-visible {
+        outline: 3px solid var(--color-verde);
+        outline-offset: 3px;
+        border-radius: 8px;
+      }
+
+      .skip-link {
+        position: absolute;
+        left: 16px;
+        top: -80px;
+        background: var(--color-gris-oscuro);
+        color: var(--color-superficie);
+        padding: 10px 16px;
+        border-radius: var(--radius-sm);
+        font-weight: 500;
+        z-index: 100;
+        transition: top 160ms var(--ease-out);
+      }
+
+      .skip-link:focus {
+        top: 16px;
+      }
+
+      .container {
+        width: 100%;
+        max-width: var(--container-max);
+        margin-inline: auto;
+        padding-inline: 20px;
+      }
+
+      section {
+        padding-block: 60px;
+        scroll-margin-top: 76px;
+      }
+
+      /* ==========================================================================
+         ANIMACIONES SUAVES DE ENTRADA (SOLO CSS)
+         ========================================================================== */
+      @keyframes fadeUpSoft {
+        from {
+          opacity: 0;
+          transform: translateY(16px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      .anim-enter {
+        animation: fadeUpSoft 560ms var(--ease-out) both;
+      }
+
+      .anim-delay-1 {
+        animation-delay: 80ms;
+      }
+
+      .anim-delay-2 {
+        animation-delay: 160ms;
+      }
+
+      .anim-delay-3 {
+        animation-delay: 240ms;
+      }
+
+      @supports (animation-timeline: view()) {
+        .anim-on-view {
+          animation: fadeUpSoft linear both;
+          animation-timeline: view();
+          animation-range: entry 4% cover 22%;
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+        .anim-enter,
+        .anim-on-view {
+          animation: none !important;
+          opacity: 1 !important;
+          transform: none !important;
+        }
+        *,
+        *::before,
+        *::after {
+          transition-duration: 0.01ms !important;
+        }
+      }
+
+      /* ==========================================================================
+         BOTONES Y ENLACES
+         ========================================================================== */
+      .btn-primary {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        min-height: 48px;
+        padding: 13px 26px;
+        border-radius: var(--radius-full);
+        background-color: var(--color-verde);
+        color: #FFFFFF;
+        font-family: var(--font-texto);
+        font-size: 0.975rem;
+        font-weight: 700;
+        line-height: 1;
+        white-space: nowrap;
+        flex-shrink: 0;
+        border: 1px solid transparent;
+        transition:
+          background-color 180ms var(--ease-out),
+          transform 180ms var(--ease-out);
+      }
+
+      .btn-primary:hover {
+        background-color: var(--color-verde-hover);
+        transform: translateY(-2px);
+      }
+
+      .btn-primary:active {
+        transform: translateY(0);
+      }
+
+      .btn-primary--compact {
+        min-height: 40px;
+        padding: 10px 18px;
+        font-size: 0.9rem;
+      }
+
+      .link-secondary {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        min-height: 44px;
+        padding-block: 6px;
+        color: var(--color-celeste-oscuro);
+        font-weight: 700;
+        font-size: 0.975rem;
+        white-space: nowrap;
+        border-bottom: 2px solid transparent;
+        transition:
+          color 160ms var(--ease-out),
+          border-color 160ms var(--ease-out);
+      }
+
+      .link-secondary:hover {
+        color: var(--color-gris-oscuro);
+        border-bottom-color: var(--color-celeste-borde);
+      }
+
+      /* ==========================================================================
+         HEADER (3 ZONAS LIMPIAS, UNA SOLA FILA)
+         ========================================================================== */
+      .site-header {
+        position: sticky;
+        top: 0;
+        z-index: 40;
+        background-color: rgba(250, 246, 238, 0.92);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        border-bottom: 1px solid var(--color-borde);
+      }
+
+      .header-inner {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+        height: 62px;
+      }
+
+      .brand-link {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        font-family: var(--font-titulos);
+        font-size: 1.32rem;
+        font-weight: 700;
+        color: var(--color-gris-oscuro);
+        white-space: nowrap;
+        flex-shrink: 0;
+      }
+
+      .brand-logo {
+        width: 34px;
+        height: 34px;
+        flex-shrink: 0;
+      }
+
+      .site-nav {
+        display: none;
+        align-items: center;
+        gap: 28px;
+      }
+
+      .site-nav a {
+        font-size: 0.94rem;
+        font-weight: 500;
+        color: var(--color-gris);
+        white-space: nowrap;
+        flex-shrink: 0;
+        padding-block: 4px;
+        border-bottom: 2px solid transparent;
+        transition:
+          color 160ms var(--ease-out),
+          border-color 160ms var(--ease-out);
+      }
+
+      .site-nav a:hover {
+        color: var(--color-gris-oscuro);
+        border-bottom-color: var(--color-verde);
+      }
+
+      .header-action {
+        display: flex;
+        align-items: center;
+        flex-shrink: 0;
+      }
+
+      /* ==========================================================================
+         ILUSTRACIONES DEL GATITO (PALETA CELESTE, VERDE Y CREMITA)
+         ========================================================================== */
+      .illustration-slot {
+        display: block;
+        width: 100%;
+        overflow: hidden;
+        background-color: var(--color-celeste);
+        border: 1px solid var(--color-celeste-borde);
+        border-radius: var(--radius-lg);
+      }
+
+      .illustration-slot img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center;
+        display: block;
+      }
+
+      .illustration-slot--hero {
+        aspect-ratio: 4 / 3;
+      }
+
+      .illustration-slot--card {
+        aspect-ratio: 4 / 3;
+        border-radius: var(--radius-sm);
+        margin-bottom: 20px;
+      }
+
+      .illustration-slot--closing {
+        aspect-ratio: 4 / 3;
+      }
+
+      /* ==========================================================================
+         1. HERO
+         ========================================================================== */
+      .hero {
+        padding-top: 40px;
+        padding-bottom: 56px;
+      }
+
+      .hero-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 32px;
+        align-items: center;
+      }
+
+      .hero-kicker {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 8px;
+        font-size: 0.88rem;
+        font-weight: 500;
+        color: var(--color-celeste-oscuro);
+        margin-bottom: 14px;
+      }
+
+      .hero-title {
+        font-size: clamp(2.4rem, 7.5vw, 3.85rem);
+        font-weight: 700;
+        line-height: 1.07;
+        margin-bottom: 18px;
+        max-width: 14ch;
+      }
+
+      .hero-title-accent {
+        color: var(--color-verde);
+      }
+
+      .hero-subtitle {
+        font-size: clamp(1.05rem, 2.2vw, 1.2rem);
+        line-height: 1.55;
+        color: var(--color-gris);
+        max-width: 48ch;
+        margin-bottom: 28px;
+      }
+
+      .hero-actions {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 16px 24px;
+      }
+
+      .hero-meta {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 8px;
+        margin-top: 22px;
+        font-size: 0.875rem;
+        color: var(--color-gris-suave);
+      }
+
+      /* ==========================================================================
+         ENCABEZADOS DE SECCIÓN
+         ========================================================================== */
+      .section-header {
+        max-width: 58ch;
+        margin-bottom: 32px;
+      }
+
+      .section-kicker {
+        font-size: 0.88rem;
+        font-weight: 700;
+        color: var(--color-verde);
+        margin-bottom: 8px;
+      }
+
+      .section-title {
+        font-size: clamp(1.75rem, 4.5vw, 2.55rem);
+        font-weight: 700;
+        line-height: 1.14;
+        margin-bottom: 12px;
+      }
+
+      .section-lead {
+        font-size: 1.04rem;
+        color: var(--color-gris);
+      }
+
+      /* ==========================================================================
+         2. CLASES A TU MEDIDA
+         ========================================================================== */
+      .tailored {
+        border-top: 1px solid var(--color-borde);
+      }
+
+      .tailored-layout {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 28px;
+        align-items: start;
+      }
+
+      .tailored-intro {
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+      }
+
+      .tailored-note {
+        padding-top: 16px;
+        border-top: 1px solid var(--color-borde);
+        font-size: 0.96rem;
+        font-weight: 500;
+        color: var(--color-gris-oscuro);
+      }
+
+      .examples-stack {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 18px;
+      }
+
+      .example-item {
+        background-color: var(--color-superficie);
+        border: 1px solid var(--color-borde);
+        border-radius: var(--radius-md);
+        padding: 24px;
+      }
+
+      .example-index {
+        font-size: 0.84rem;
+        font-weight: 700;
+        color: var(--color-celeste-oscuro);
+        font-variant-numeric: tabular-nums;
+        margin-bottom: 8px;
+      }
+
+      .example-item h3 {
+        font-size: 1.24rem;
+        font-weight: 600;
+        line-height: 1.25;
+        margin-bottom: 8px;
+      }
+
+      .example-item p {
+        font-size: 0.97rem;
+      }
+
+      /* ==========================================================================
+         3. TRES TARJETAS: CONVERSACIÓN, EXÁMENES, A TU MEDIDA
+         ========================================================================== */
+      .pillars-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 20px;
+      }
+
+      .pillar-card {
+        display: flex;
+        flex-direction: column;
+        background-color: var(--color-superficie);
+        border: 1px solid var(--color-borde);
+        border-radius: var(--radius-md);
+        padding: 24px;
+        transition:
+          transform 180ms var(--ease-out),
+          border-color 180ms var(--ease-out);
+      }
+
+      .pillar-card:hover {
+        transform: translateY(-3px);
+        border-color: var(--color-celeste-borde);
+      }
+
+      .pillar-card--accent {
+        background-color: var(--color-crema-suave);
+        justify-content: space-between;
+      }
+
+      .pillar-card h3 {
+        font-size: 1.4rem;
+        font-weight: 700;
+        margin-bottom: 10px;
+      }
+
+      .pillar-card p {
+        font-size: 0.98rem;
+        margin-bottom: 18px;
+      }
+
+      .pillar-topics {
+        margin-top: auto;
+        padding-top: 14px;
+        border-top: 1px solid var(--color-borde);
+        font-size: 0.86rem;
+        font-weight: 500;
+        color: var(--color-celeste-oscuro);
+      }
+
+      .pillar-highlight {
+        margin-bottom: 20px;
+        padding: 20px;
+        border-radius: var(--radius-sm);
+        background-color: var(--color-verde-suave);
+        color: var(--color-gris-oscuro);
+      }
+
+      .pillar-highlight strong {
+        display: block;
+        font-family: var(--font-titulos);
+        font-size: 1.1rem;
+        font-weight: 600;
+        color: var(--color-verde);
+        margin-bottom: 4px;
+      }
+
+      .pillar-highlight span {
+        font-size: 0.92rem;
+        color: var(--color-gris);
+      }
+
+      /* ==========================================================================
+         4. UN ESPACIO SIN JUICIOS
+         ========================================================================== */
+      .safe-space-card {
+        background-color: var(--color-celeste-suave);
+        border: 1px solid var(--color-celeste);
+        border-radius: var(--radius-lg);
+        padding: 32px 24px;
+      }
+
+      .safe-space-inner {
+        max-width: 68ch;
+        margin-inline: auto;
+      }
+
+      .safe-space-quote {
+        font-family: var(--font-titulos);
+        font-size: clamp(1.38rem, 3.3vw, 2rem);
+        font-weight: 600;
+        line-height: 1.3;
+        color: var(--color-gris-oscuro);
+        text-wrap: balance;
+        margin-top: 14px;
+        margin-bottom: 20px;
+      }
+
+      .safe-space-copy {
+        font-size: 1.02rem;
+        color: var(--color-gris);
+        max-width: 60ch;
+      }
+
+      /* ==========================================================================
+         5. CÓMO FUNCIONA (3 PASOS)
+         ========================================================================== */
+      .steps-list {
+        list-style: none;
+        padding: 0;
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 18px;
+      }
+
+      .step-card {
+        background-color: var(--color-superficie);
+        border: 1px solid var(--color-borde);
+        border-radius: var(--radius-md);
+        padding: 24px;
+      }
+
+      .step-number {
+        display: inline-block;
+        font-family: var(--font-titulos);
+        font-size: 1.55rem;
+        font-weight: 700;
+        line-height: 1;
+        color: var(--color-verde);
+        font-variant-numeric: tabular-nums;
+        margin-bottom: 12px;
+      }
+
+      .step-card h3 {
+        font-size: 1.25rem;
+        font-weight: 600;
+        margin-bottom: 8px;
+      }
+
+      .step-card p {
+        font-size: 0.96rem;
+      }
+
+      .format-details {
+        margin-top: 28px;
+        padding-top: 22px;
+        border-top: 1px solid var(--color-borde);
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 10px 14px;
+        font-size: 0.94rem;
+        color: var(--color-gris);
+      }
+
+      .format-details strong {
+        color: var(--color-gris-oscuro);
+        font-weight: 700;
+      }
+
+      /* ==========================================================================
+         6. CIERRE CON LLAMADO A LA ACCIÓN
+         ========================================================================== */
+      .closing {
+        padding-bottom: 104px;
+      }
+
+      .closing-box {
+        background-color: var(--color-superficie);
+        border: 1px solid var(--color-borde);
+        border-radius: var(--radius-lg);
+        padding: 32px 24px;
+        box-shadow: var(--shadow-soft);
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 28px;
+        align-items: center;
+      }
+
+      .closing-copy h2 {
+        font-size: clamp(1.85rem, 4.8vw, 2.65rem);
+        font-weight: 700;
+        line-height: 1.12;
+        margin-bottom: 14px;
+      }
+
+      .closing-copy p {
+        font-size: 1.03rem;
+        max-width: 48ch;
+        margin-bottom: 24px;
+      }
+
+      .closing-actions {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 16px 24px;
+      }
+
+      /* ==========================================================================
+         FOOTER DISCRETO
+         ========================================================================== */
+      .site-footer {
+        border-top: 1px solid var(--color-borde);
+        padding-block: 32px 96px;
+        background-color: var(--color-crema-suave);
+      }
+
+      .footer-inner {
+        display: flex;
+        flex-direction: column;
+        gap: 18px;
+      }
+
+      .footer-brand {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 10px 14px;
+      }
+
+      .footer-tagline {
+        font-size: 0.92rem;
+        color: var(--color-gris);
+      }
+
+      .footer-links {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 10px 18px;
+        font-size: 0.9rem;
+        color: var(--color-gris);
+      }
+
+      .footer-links a {
+        font-weight: 500;
+        color: var(--color-gris-oscuro);
+        border-bottom: 1px solid transparent;
+        transition: border-color 160ms var(--ease-out);
+      }
+
+      .footer-links a:hover {
+        border-bottom-color: var(--color-verde);
+      }
+
+      /* ==========================================================================
+         BOTÓN FLOTANTE FIJO DE WHATSAPP (VISIBLE EN CELULAR Y DESKTOP)
+         Compacto para no tapar contenido en pantallas chicas.
+         ========================================================================== */
+      .whatsapp-float {
+        position: fixed;
+        right: 16px;
+        bottom: 16px;
+        z-index: 50;
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        min-height: 50px;
+        padding: 12px 20px;
+        border-radius: var(--radius-full);
+        background-color: var(--color-verde);
+        color: #FFFFFF;
+        font-family: var(--font-texto);
+        font-size: 0.94rem;
+        font-weight: 700;
+        line-height: 1;
+        white-space: nowrap;
+        box-shadow: var(--shadow-float);
+        border: 2px solid var(--color-crema);
+        transition:
+          background-color 180ms var(--ease-out),
+          transform 180ms var(--ease-out);
+      }
+
+      .whatsapp-float:hover {
+        background-color: var(--color-verde-hover);
+        transform: translateY(-2px);
+      }
+
+      .whatsapp-float svg {
+        width: 22px;
+        height: 22px;
+        flex-shrink: 0;
+      }
+
+      .whatsapp-float__short {
+        display: inline;
+      }
+
+      .whatsapp-float__full {
+        display: none;
+      }
+
+      /* ==========================================================================
+         BREAKPOINTS RESPONSIVE (TABLET Y DESKTOP)
+         ========================================================================== */
+      @media (min-width: 480px) {
+        .whatsapp-float__short {
+          display: none;
+        }
+        .whatsapp-float__full {
+          display: inline;
+        }
+      }
+
+      @media (min-width: 768px) {
+        .container {
+          padding-inline: 32px;
+        }
+
+        section {
+          padding-block: 80px;
+        }
+
+        .site-nav {
+          display: flex;
+        }
+
+        .hero {
+          padding-top: 64px;
+          padding-bottom: 76px;
+        }
+
+        .hero-grid {
+          grid-template-columns: 1.15fr 0.85fr;
+          gap: 48px;
+          align-items: stretch;
+        }
+
+        .hero-copy {
+          display: flex;
+          flex-direction: column;
+          justify-content: center;
+        }
+
+        .illustration-slot--hero {
+          min-height: 380px;
+          height: 100%;
+        }
+
+        .tailored-layout {
+          grid-template-columns: 0.92fr 1.08fr;
+          gap: 48px;
+        }
+
+        .pillars-grid {
+          grid-template-columns: repeat(3, 1fr);
+          gap: 24px;
+        }
+
+        .safe-space-card {
+          padding: 52px 48px;
+        }
+
+        .steps-list {
+          grid-template-columns: repeat(3, 1fr);
+          gap: 24px;
+        }
+
+        .closing-box {
+          grid-template-columns: 1.15fr 0.85fr;
+          gap: 40px;
+          padding: 48px;
+        }
+
+        .illustration-slot--closing {
+          min-height: 260px;
+          height: 100%;
+        }
+
+        .site-footer {
+          padding-block: 36px;
+        }
+
+        .footer-inner {
+          flex-direction: row;
+          align-items: center;
+          justify-content: space-between;
+        }
+
+        .whatsapp-float {
+          right: 24px;
+          bottom: 24px;
+          padding: 13px 22px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <a class="skip-link" href="#contenido-principal">Ir al contenido principal</a>
+
+    <!-- HEADER: 3 zonas (logo + navegación + botón principal) -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand-link" href="#inicio" aria-label="Easy Peasy, volver al inicio">
+          <!-- Logo de línea simple y minimalista: gatito con gafas verdes -->
+          <!-- Si querés usar tu archivo de logo adjunto, reemplazá este SVG por <img src="[ruta-del-logo]" alt="Logo de Easy Peasy" class="brand-logo" /> -->
+          <svg
+            class="brand-logo"
+            viewBox="0 0 64 64"
+            fill="none"
+            aria-hidden="true"
+          >
+            <path
+              d="M15 26L18.5 12.5L28.5 19.5C30.8 19 33.2 19 35.5 19.5L45.5 12.5L49 26C52 30 53 35 51.8 40C50.2 47.6 42.4 52.5 32 52.5C21.6 52.5 13.8 47.6 12.2 40C11 35 12 30 15 26Z"
+              stroke="#2B3338"
+              stroke-width="2.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+            <circle cx="23.5" cy="34.5" r="6.8" stroke="#2E7D5B" stroke-width="3" />
+            <circle cx="40.5" cy="34.5" r="6.8" stroke="#2E7D5B" stroke-width="3" />
+            <path d="M30.3 34.5H33.7" stroke="#2E7D5B" stroke-width="3" stroke-linecap="round" />
+            <path
+              d="M29.8 43C31.1 44.3 32.9 44.3 34.2 43"
+              stroke="#2B3338"
+              stroke-width="2.4"
+              stroke-linecap="round"
+            />
+          </svg>
+          <span>Easy Peasy</span>
+        </a>
+
+        <nav class="site-nav" aria-label="Secciones principales">
+          <a href="#a-medida">A tu medida</a>
+          <a href="#ejes">Qué practicamos</a>
+          <a href="#sin-juicios">Sin juicios</a>
+          <a href="#como-funciona">Cómo funciona</a>
+        </nav>
+
+        <div class="header-action">
+          <a
+            class="btn-primary btn-primary--compact"
+            href="https://wa.me/112345678910?text=Hola!%20Quiero%20info%20sobre%20las%20clases%20de%20Easy%20Peasy"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Escribime
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="contenido-principal">
+      <!-- 1. HERO -->
+      <section class="hero" id="inicio">
+        <div class="container hero-grid">
+          <div class="hero-copy anim-enter">
+            <p class="hero-kicker">
+              <span>Clases particulares de inglés online</span>
+              <span aria-hidden="true">·</span>
+              <span>Individuales y por videollamada</span>
+            </p>
+
+            <h1 class="hero-title">
+              El inglés que <span class="hero-title-accent">sí entendés</span>
+            </h1>
+
+            <p class="hero-subtitle">
+              Clases de 60 minutos armadas a tu medida para soltarte al hablar, sin vergüenza ni instituto rígido.
+            </p>
+
+            <div class="hero-actions">
+              <a
+                class="btn-primary"
+                href="https://wa.me/112345678910?text=Hola!%20Quiero%20info%20sobre%20las%20clases%20de%20Easy%20Peasy"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Consultá por tu primera clase
+              </a>
+              <a class="link-secondary" href="#como-funciona">
+                Ver cómo funciona
+                <span aria-hidden="true">↓</span>
+              </a>
+            </div>
+
+            <div class="hero-meta">
+              <span>Clases sueltas o packs</span>
+              <span aria-hidden="true">·</span>
+              <span>A tu ritmo y según tus metas</span>
+            </div>
+          </div>
+
+          <figure class="illustration-slot illustration-slot--hero anim-enter anim-delay-1">
+            <img
+              src="/src/assets/images/gatito_hero_leyendo_1796137446873.jpg"
+              alt="Ilustración del gatito de Easy Peasy con lentes redondos verdes leyendo un libro en un rincón cómodo"
+              referrerpolicy="no-referrer"
+            />
+          </figure>
+        </div>
+      </section>
+
+      <!-- 2. CLASES A TU MEDIDA -->
+      <section class="tailored" id="a-medida">
+        <div class="container tailored-layout anim-on-view">
+          <div class="tailored-intro">
+            <p class="section-kicker">Cada clase parte de cero</p>
+            <h2 class="section-title">Clases a tu medida</h2>
+            <p class="section-lead">
+              No seguimos un programa fijo igual para todos. Diseñamos cada encuentro según tus intereses, tu carrera o el objetivo que quieras destrabar ahora.
+            </p>
+            <p class="tailored-note">
+              Si el tema te importa de verdad, hablar en inglés deja de ser una carga y empieza a fluir.
+            </p>
+          </div>
+
+          <div class="examples-stack">
+            <article class="example-item">
+              <p class="example-index">Ejemplo 01</p>
+              <h3>Una clase armada sobre tu serie favorita</h3>
+              <p>
+                Elegimos una escena o un capítulo que te enganche, vemos expresiones cotidianas reales y charlamos sobre lo que pasó para que ganes vocabulario útil sin memorizar listas aburridas.
+              </p>
+            </article>
+
+            <article class="example-item">
+              <p class="example-index">Ejemplo 02</p>
+              <h3>Una entrevista para una beca o tu primer trabajo</h3>
+              <p>
+                Simulamos las preguntas que te pueden hacer, ordenamos cómo contar tu experiencia y practicamos tus respuestas hasta que te sientas con confianza para defenderlas en vivo.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. TRES TARJETAS: CONVERSACIÓN, EXÁMENES, A TU MEDIDA -->
+      <section id="ejes">
+        <div class="container anim-on-view">
+          <div class="section-header">
+            <p class="section-kicker">Tres formas de empezar</p>
+            <h2 class="section-title">Elegí en qué querés enfocarte</h2>
+            <p class="section-lead">
+              Podés trabajar un solo objetivo o combinar temas según lo que necesites en este momento de tu facu o tu trabajo.
+            </p>
+          </div>
+
+          <div class="pillars-grid">
+            <article class="pillar-card">
+              <figure class="illustration-slot illustration-slot--card">
+                <img
+                  src="/src/assets/images/gatito_charlando_1796137786902.jpg"
+                  alt="Ilustración del gatito de Easy Peasy con lentes verdes y auriculares charlando por videollamada"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                />
+              </figure>
+              <h3>Conversación</h3>
+              <p>
+                Para dejar de frenarte antes de hablar y ganar soltura en situaciones reales: entrevistas laborales, postulaciones a becas, intercambios o viajes.
+              </p>
+              <p class="pillar-topics">Entrevistas · Becas · Intercambios · Viajes</p>
+            </article>
+
+            <article class="pillar-card">
+              <figure class="illustration-slot illustration-slot--card">
+                <img
+                  src="/src/assets/images/gatito_escuchando_1796137784155.jpg"
+                  alt="Ilustración del gatito de Easy Peasy con lentes verdes escuchando atento y tomando notas en su cuaderno"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                />
+              </figure>
+              <h3>Exámenes</h3>
+              <p>
+                Preparación clara y acompañada para llegar sin nervios a tu fecha. Practicamos cada parte con foco en lo que realmente te cuesta, sin presión de aula.
+              </p>
+              <p class="pillar-topics">Práctica real · Estrategias simples · A tu ritmo</p>
+            </article>
+
+            <article class="pillar-card pillar-card--accent">
+              <div>
+                <div class="pillar-highlight">
+                  <strong>Tu objetivo manda</strong>
+                  <span>Desde retomar después de años hasta preparar una charla puntual.</span>
+                </div>
+                <h3>A tu medida</h3>
+                <p>
+                  ¿Tenés que presentar un proyecto en la facu, comunicarte mejor en tu primer trabajo o practicar un tema puntual? Armamos las clases alrededor de lo que necesitás hoy.
+                </p>
+              </div>
+              <p class="pillar-topics">Facultad · Primeros trabajos · Metas propias</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. UN ESPACIO SIN JUICIOS -->
+      <section id="sin-juicios">
+        <div class="container anim-on-view">
+          <div class="safe-space-card">
+            <div class="safe-space-inner">
+              <p class="section-kicker">Un espacio sin juicios</p>
+              <blockquote class="safe-space-quote">
+                “Ya sabés más inglés del que creés. Lo que te falta es hablarlo, y acá lo practicás a tu medida, sin que nadie te juzgue.”
+              </blockquote>
+              <p class="safe-space-copy">
+                Si estudiaste inglés durante años y entendés bastante, pero te trabás al hablar por vergüenza, le pasa a muchísima gente. Acá equivocarse no es un problema: es parte normal de aprender. Probás, te corregimos con paciencia y seguís hablando con confianza.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. CÓMO FUNCIONA (3 PASOS) -->
+      <section id="como-funciona">
+        <div class="container anim-on-view">
+          <div class="section-header">
+            <p class="section-kicker">Simple y sin vueltas</p>
+            <h2 class="section-title">Cómo funciona</h2>
+            <p class="section-lead">
+              Todas las clases duran 60 minutos, son individuales por videollamada y podés tomarlas sueltas o en pack según tu objetivo y tu disponibilidad semanal.
+            </p>
+          </div>
+
+          <ol class="steps-list">
+            <li class="step-card">
+              <span class="step-number">01</span>
+              <h3>Me escribís</h3>
+              <p>
+                Mandame un mensaje directo contándome en qué andás con el inglés y qué te gustaría destrabar.
+              </p>
+            </li>
+
+            <li class="step-card">
+              <span class="step-number">02</span>
+              <h3>Charlamos sobre qué querés lograr</h3>
+              <p>
+                Vemos tus metas, tus gustos y cuántos días por semana te queda cómodo sumar una clase.
+              </p>
+            </li>
+
+            <li class="step-card">
+              <span class="step-number">03</span>
+              <h3>Armamos tu primera clase</h3>
+              <p>
+                Preparo una clase de 60 minutos pensada para vos y empezamos por videollamada a tu ritmo.
+              </p>
+            </li>
+          </ol>
+
+          <div class="format-details">
+            <strong>60 minutos por clase</strong>
+            <span aria-hidden="true">·</span>
+            <span>Individuales por videollamada</span>
+            <span aria-hidden="true">·</span>
+            <span>Clases sueltas o packs según tu semana</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. CIERRE CON LLAMADO A LA ACCIÓN -->
+      <section class="closing" id="contacto">
+        <div class="container anim-on-view">
+          <div class="closing-box">
+            <div class="closing-copy">
+              <p class="section-kicker">¿Charlamos?</p>
+              <h2>Sacate el miedo de hablar inglés a tu ritmo</h2>
+              <p>
+                Escribime por mensaje directo y coordinamos tu primera clase. Contame qué querés lograr y vemos juntos cómo empezar.
+              </p>
+
+              <div class="closing-actions">
+                <a
+                  class="btn-primary"
+                  href="https://wa.me/112345678910?text=Hola!%20Quiero%20info%20sobre%20las%20clases%20de%20Easy%20Peasy"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Escribirme por WhatsApp
+                </a>
+
+                <a
+                  class="link-secondary"
+                  href="https://www.instagram.com/easypeasy.classes/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Seguime en Instagram @easypeasy.classes
+                  <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </div>
+
+            <figure class="illustration-slot illustration-slot--closing">
+              <img
+                src="/src/assets/images/gatito_cierre_saludando_1796137786984.jpg"
+                alt="Ilustración del gatito de Easy Peasy con lentes verdes saludando junto a una pila de libros"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+              />
+            </figure>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <a class="brand-link" href="#inicio">
+            <svg
+              class="brand-logo"
+              viewBox="0 0 64 64"
+              fill="none"
+              aria-hidden="true"
+            >
+              <path
+                d="M15 26L18.5 12.5L28.5 19.5C30.8 19 33.2 19 35.5 19.5L45.5 12.5L49 26C52 30 53 35 51.8 40C50.2 47.6 42.4 52.5 32 52.5C21.6 52.5 13.8 47.6 12.2 40C11 35 12 30 15 26Z"
+                stroke="#2B3338"
+                stroke-width="2.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <circle cx="23.5" cy="34.5" r="6.8" stroke="#2E7D5B" stroke-width="3" />
+              <circle cx="40.5" cy="34.5" r="6.8" stroke="#2E7D5B" stroke-width="3" />
+              <path d="M30.3 34.5H33.7" stroke="#2E7D5B" stroke-width="3" stroke-linecap="round" />
+              <path
+                d="M29.8 43C31.1 44.3 32.9 44.3 34.2 43"
+                stroke="#2B3338"
+                stroke-width="2.4"
+                stroke-linecap="round"
+              />
+            </svg>
+            <span>Easy Peasy</span>
+          </a>
+          <span aria-hidden="true">·</span>
+          <span class="footer-tagline">El inglés que sí entendés</span>
+        </div>
+
+        <div class="footer-links">
+          <a
+            href="https://wa.me/112345678910?text=Hola!%20Quiero%20info%20sobre%20las%20clases%20de%20Easy%20Peasy"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            WhatsApp (112345678910)
+          </a>
+          <span aria-hidden="true">·</span>
+          <a
+            href="https://www.instagram.com/easypeasy.classes/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Instagram (@easypeasy.classes)
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- BOTÓN FLOTANTE FIJO DE WHATSAPP -->
+    <a
+      class="whatsapp-float"
+      href="https://wa.me/112345678910?text=Hola!%20Quiero%20info%20sobre%20las%20clases%20de%20Easy%20Peasy"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Escribir por WhatsApp para pedir info sobre las clases de Easy Peasy"
+    >
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <path
+          d="M20.5 11.8C20.5 16.5 16.7 20.3 12 20.3C10.5 20.3 9.1 19.9 7.9 19.2L3.5 20.5L4.8 16.3C4 15 3.5 13.5 3.5 11.8C3.5 7.1 7.3 3.3 12 3.3C16.7 3.3 20.5 7.1 20.5 11.8Z"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        />
+        <path
+          d="M9.4 8.9C9.2 8.5 9 8.5 8.7 8.5C8.5 8.5 8.2 8.5 8 8.8C7.7 9.1 7 9.8 7 11.1C7 12.4 7.9 13.6 8.1 13.8C8.2 14 10 16.8 12.8 17.9C15.1 18.8 15.6 18.6 16.1 18.5C16.6 18.4 17.7 17.8 17.9 17.1C18.1 16.4 18.1 15.8 18 15.7C17.9 15.6 17.7 15.5 17.3 15.3C16.9 15.1 15.6 14.5 15.3 14.4C15.1 14.3 14.9 14.3 14.7 14.5C14.5 14.8 14 15.4 13.8 15.6C13.6 15.8 13.5 15.8 13.1 15.6C12.7 15.4 11.6 15 10.3 13.9C9.3 13 8.7 12 8.5 11.6C8.3 11.3 8.5 11.1 8.7 10.9C8.8 10.7 9 10.5 9.2 10.3C9.4 10.1 9.4 9.9 9.5 9.7C9.6 9.5 9.6 9.3 9.4 8.9Z"
+          fill="currentColor"
+        />
+      </svg>
+      <span class="whatsapp-float__short">WhatsApp</span>
+      <span class="whatsapp-float__full">Escribime por WhatsApp</span>
+    </a>
+  </body>
+</html>
